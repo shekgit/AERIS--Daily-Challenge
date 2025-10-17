@@ -1,0 +1,617 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  max-width: 100%;
+  font-family: "Inter", sans-serif;
+  font-size: 10px;
+  background-color: black;
+}
+
+main {
+  display: grid;
+  grid-template-columns: 1fr;
+  max-width: 100%;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+main p {
+  font-size: clamp(1.4rem, 2.5vw, 1.6rem);
+  line-height: 1.6;
+  font-weight: 400;
+}
+main section {
+  margin-bottom: 2rem;
+  display: grid;
+  grid-template-columns: 1fr;
+  width: 100%;
+  max-width: 100%;
+  padding: 0;
+}
+main .hero-container {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  background-color: #e3dad1;
+  gap: 2rem;
+  width: 100%;
+}
+main .left {
+  display: grid;
+  padding: 1rem;
+  height: 90vh;
+  width: 100%;
+  max-width: 20rem;
+  justify-content: right;
+}
+main .left-top {
+  width: 18rem;
+  align-items: start;
+  text-align: right;
+  font-size: clamp(2rem, 2vw, 2rem);
+}
+main .left-top p {
+  padding: 1rem;
+  opacity: 0.4;
+  font-weight: 300;
+}
+main .left-bottom {
+  align-items: end;
+  align-content: end;
+  justify-self: right;
+  display: block;
+}
+main .left-bottom img {
+  height: 15rem;
+}
+main .semi-circle {
+  float: right;
+  width: 100%;
+  height: 50%;
+  background-color: #a8927a;
+  border-radius: 50%;
+  margin-right: -12rem;
+  margin-bottom: -20rem;
+}
+main .right {
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+  width: 100%;
+  max-width: 100%;
+  justify-items: center;
+  align-items: center;
+  height: auto;
+  text-align: center;
+}
+main h1 {
+  font-size: clamp(21rem, 15vw, 20rem);
+  font-weight: 700;
+  text-align: center;
+  max-width: 100%;
+  color: darkgoldenrod;
+  opacity: 0.8;
+  align-items: center;
+  justify-self: center;
+}
+main .right img {
+  width: 100%;
+}
+main .rt-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 2rem;
+}
+main .right p {
+  font-size: clamp(0.5rem, 1.2vw, 2.1rem);
+  font-weight: 500;
+  transform: rotate(-69deg);
+  order: -1;
+  white-space: nowrap;
+  margin-right: -13rem;
+}
+main .page-2 {
+  margin-top: 0;
+  gap: 0.5rem;
+  background-color: #e3dad1;
+  background-image: url(https://ik.imagekit.io/shekgit/ui/a17-1t.png);
+  background-size: 101% 40%;
+  background-position: bottom;
+  background-repeat: no-repeat;
+}
+main .page-2-top {
+  display: grid;
+  grid-template-columns: auto 1fr 1fr;
+  padding: 2rem;
+}
+main .page-2-top-left {
+  width: 100%;
+  max-width: 40rem;
+  padding: 1rem;
+}
+main .page-2-top-left img {
+  width: 100%;
+}
+main .page-2-top-left h2 {
+  font-size: clamp(2rem, 2vw, 2rem);
+  color: #b8860b;
+}
+main .page-2-top-left p {
+  font-size: 1.4rem;
+  line-height: 1.5;
+  text-align: justify;
+  text-align: end;
+}
+main .jr {
+  width: 50%;
+  text-align: justify;
+  justify-self: right;
+}
+main .img-container-2 {
+  position: relative;
+  width: 100%;
+  height: 30rem;
+}
+main .img-bg {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  width: 80%;
+  max-width: 40rem;
+}
+main .img-inhaler {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  width: 60%;
+  max-width: 250px;
+}
+main .page-2-top-mid {
+  text-align: center;
+  display: grid;
+  align-content: start;
+  width: 100%;
+  padding: 1rem;
+}
+main .flex-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  text-align: start;
+  width: 100%;
+  max-width: 100%;
+}
+main .page-2-top-left h2,
+main .page-2-top-mid h2,
+main .page-2-top-right h2 {
+  font-size: clamp(1.8rem, 4vw, 2.5rem);
+  font-weight: 600;
+  color: #b8860b;
+}
+main .page-2-top-mid h3 {
+  font-size: clamp(1.5rem, 3vw, 1.8rem);
+  font-weight: 500;
+  background-color: black;
+  border: 2px solid black;
+  border-radius: 1rem;
+  color: white;
+  opacity: 0.8;
+}
+main .number {
+  background-color: #b8860b;
+  border-radius: 50%;
+  height: 50%;
+  width: 50%;
+}
+main .page-2-top-mid p,
+main .page-2-top-right p {
+  font-size: 1.4rem;
+  line-height: 1.5;
+  text-align: justify;
+  text-align: start;
+}
+main .guideline-text {
+  width: 50%;
+  text-align: center;
+}
+main .img-grp {
+  width: 80%;
+  justify-self: center;
+}
+main .page-2-top-right {
+  width: 100%;
+  display: grid;
+  text-align: left;
+  align-self: start;
+  gap: 4rem;
+}
+main .img-howtouse,
+main .img-lung {
+  width: 100%;
+}
+main .img-container-3 {
+  position: relative;
+}
+main .img-howtouse {
+  position: absolute;
+  top: -3rem;
+  left: -12rem;
+  z-index: 10;
+}
+main .img-lung {
+  position: absolute;
+  right: -2rem;
+  top: -2rem;
+  width: 30rem;
+}
+main .page-2-top-right-text {
+  width: 100%;
+  max-width: 50rem;
+  align-self: center;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  margin-top: 5rem;
+}
+main .page-2-bottom {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  padding: 2rem;
+  width: 100%;
+  display: grid;
+  place-items: center;
+  width: 100%;
+}
+main .box {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  padding: 2rem;
+  text-align: center;
+  align-items: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+main .box1 {
+  background-color: red;
+  border-radius: 50%;
+  height: 10rem;
+  width: 10rem;
+  text-align: center;
+  justify-self: center;
+  padding: 0;
+}
+main .box1 h3 {
+  font-size: clamp(1.7rem, 1.7vw, 1.7rem);
+  color: white;
+}
+main .box1 p {
+  font-size: clamp(1.2rem, 1.2vw, 1.2rem);
+  color: white;
+}
+main .page-2-bottom h3 {
+  background-color: black;
+  color: white;
+  font-size: clamp(1.6rem, 3vw, 2rem);
+  border: 0.8rem solid black;
+  opacity: 0.8;
+  font-size: clamp(1.6rem, 3vw, 2rem);
+  font-weight: 600;
+}
+main .page-2-bottom p {
+  color: white;
+  font-size: 1.4rem;
+  line-height: 1.5;
+  text-align: justify;
+  opacity: 0.7;
+}
+main .box h2 {
+  border-radius: 50%;
+  color: white;
+  background-color: red;
+  width: 2rem;
+  height: 2rem;
+  font-size: clamp(2rem, 2vw, 2rem);
+  text-align: center;
+  justify-self: center;
+}
+main .relative-for-line {
+  position: relative;
+}
+main .box1 h4 {
+  font-size: clamp(1.6rem, 1.6vw, 1.6rem);
+  color: white;
+}
+main .top-align {
+  margin-top: 0;
+  justify-content: start;
+  align-items: center;
+}
+main .bot-align {
+  margin-bottom: 0;
+  justify-content: end;
+  align-items: center;
+}
+main .rib {
+  position: relative;
+}
+main .rib p {
+  position: absolute;
+  left: 6rem;
+  top: 3.5rem;
+  color: white;
+  font-size: clamp(2rem, 2vw, 2rem);
+  font-weight: 600;
+}
+main .page-3 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  background-color: #e3dad1;
+  padding: 2rem;
+}
+main .page-3-left {
+  width: 100%;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  padding: 2rem;
+}
+main .page-3-left-text {
+  position: relative;
+}
+main .psy {
+  position: absolute;
+  left: 25rem;
+  top: -2rem;
+  height: 12rem;
+}
+main .page-3-left-text h2 {
+  font-size: clamp(2.5rem, 6vw, 5rem);
+  font-weight: 700;
+}
+main .page-3-left-text h2:nth-child(2) {
+  color: #b8860b;
+}
+main .page-3-left-text h2:nth-child(3) {
+  color: #8b7500;
+}
+main .page-3-left-text h2:nth-child(4) {
+  background: linear-gradient(145deg, maroon, #b8860b);
+  -webkit-background-clip: text;
+          background-clip: text;
+  color: transparent;
+}
+main .page-3-left-text h2:nth-child(5) {
+  color: #b8860b;
+}
+main .page-3-left-text h3 {
+  font-size: clamp(2.7rem, 2.7vw, 2.7rem);
+}
+main .page-3-left-text h3,
+main .page-3-left-text h4 {
+  font-size: clamp(2rem, 4vw, 2.7rem);
+  background: linear-gradient(145deg, #ffd700, #b8860b);
+  -webkit-background-clip: text;
+          background-clip: text;
+  color: transparent;
+  font-weight: 600;
+}
+main .page-3-left-text h4 {
+  font-size: clamp(2.4rem, 2.4vw, 2.4rem);
+}
+main .page-3-left-text p {
+  font-size: 1.4rem;
+  line-height: 1.5;
+  text-align: justify;
+  display: flex;
+  align-items: center;
+  justify-items: center;
+}
+main .page-3-left-text p::before,
+main .page-3-rt-mid-1 p::before,
+main .page-3-rt-mid-2 p::before,
+main .page-3-right-bot-1 p::before {
+  content: "*";
+  font-size: clamp(2.5rem, 2.5vw, 2.5rem);
+  text-align: justify;
+  padding: 2rem;
+  justify-items: center;
+}
+main .eco {
+  max-width: 100%;
+}
+main .end {
+  max-width: 100%;
+}
+main .page-3-left-2 {
+  display: grid;
+  align-items: center;
+}
+main .page-3-left-2 img {
+  height: auto;
+  max-width: 100%;
+}
+main .page-3-right {
+  max-width: 100%;
+  display: grid;
+  align-content: start;
+  text-align: end;
+  padding: 2rem;
+}
+main .page-3-right-top {
+  font-size: clamp(1.2rem, 1.2vw, 1.2rem);
+  gap: 2rem;
+  max-width: 100%;
+  flex: 1;
+  text-align: end;
+}
+main .page-3-right-top-1 {
+  flex: 1;
+  max-width: 100%;
+  font-size: 1.4rem;
+}
+main .page-3-right-top-1 h2,
+main .page-3-right-top-1 h3,
+main .page-3-right-bot-1 h2 {
+  background: linear-gradient(145deg, #ffd700, #b8860b);
+  -webkit-background-clip: text;
+          background-clip: text;
+  color: transparent;
+  font-weight: 600;
+}
+main .img-page3 {
+  max-width: 50%;
+  padding: 1rem;
+  flex: 1;
+}
+main .page-3-right-mid,
+main .page-3-right-bottom,
+main .page-3-right-top {
+  display: flex;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 2rem;
+  color: rgba(255, 255, 255, 0.6);
+  background-color: #500000;
+  font-size: 1.4rem;
+  line-height: 1.5;
+  text-align: justify;
+}
+main .img-page3-bot {
+  width: 100%;
+}
+main .page-3-right-bot-1 {
+  width: 100%;
+}
+main .page-3-right-bottom {
+  border-top: 2px solid white;
+  padding: 2rem;
+}
+main .page-3-rt-mid-2 {
+  padding: 2rem;
+}
+main .page-4 {
+  display: grid;
+  grid-template-columns: 1fr;
+  background-color: #e3dad1;
+  background-image: url(https://ik.imagekit.io/shekgit/ui/a13-1t.png);
+  background-size: 100% 50%;
+  background-position: center bottom;
+  background-repeat: no-repeat;
+  min-width: 100%;
+  padding: 2rem;
+  align-content: start;
+}
+main .page-4-top {
+  display: flex;
+  justify-content: flex-start;
+  align-items: flex-start;
+  padding: 2rem;
+  width: 100%;
+  gap: 2rem;
+}
+main .page-4-top-1 h2 {
+  font-size: clamp(3rem, 8vw, 6rem);
+  font-weight: 800;
+  background: linear-gradient(145deg, #ffd700, #b8860b);
+  -webkit-background-clip: text;
+          background-clip: text;
+  color: transparent;
+  font-weight: 600;
+}
+main .page-4-top-1 {
+  width: 80%;
+}
+main .page-4-top-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+}
+main .page-4-top-2 p {
+  font-size: clamp(1.5rem, 3vw, 1.8rem);
+  font-weight: 500;
+  min-width: 100%;
+}
+main .circle {
+  width: 8rem;
+  height: 8rem;
+  border-radius: 50%;
+  background-image: url(https://ik.imagekit.io/shekgit/ui/a22-1t.png);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+main .page-4-top-3 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 80%;
+}
+main .page-4-top-2 {
+  border-top: 8px solid #cfb53b;
+  padding-top: 1rem;
+}
+main .page-4-bot {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  gap: 2rem;
+}
+main .page-4-bot-1,
+main .page-4-bot-2,
+main .page-4-bot-3,
+main .page-4-bot-4 {
+  display: grid;
+  grid-template-columns: 1fr;
+  align-content: start;
+  justify-content: start;
+  gap: 2rem;
+  font-size: 1.4rem;
+  line-height: 1.5;
+  text-align: justify;
+  border-left: 2px dashed maroon;
+  padding-left: 2rem;
+}
+main .page-4-bot-1 h2,
+main .page-4-bot-2 h2,
+main .page-4-bot-3 h2,
+main .page-4-bot-4 h2 {
+  font-size: clamp(1.6rem, 3vw, 2rem);
+  font-weight: 600;
+  text-align: justify;
+  color: maroon;
+}
+main .page-4-bot-1 p::before,
+main .page-4-bot-2 p::before,
+main .page-4-bot-3 p::before,
+main .page-4-bot-4 p::before {
+  content: "*";
+  font-size: 1.4rem;
+  line-height: 1.5;
+  text-align: justify;
+  justify-items: center;
+  text-align: justify;
+  margin-right: 1rem;
+}
+main .page-4-bot-1 p,
+main .page-4-bot-2 p,
+main .page-4-bot-3 p,
+main .page-4-bot-4 p {
+  font-size: 1.4rem;
+  line-height: 1.5;
+  text-align: justify;
+  justify-items: center;
+  text-align: justify;
+}
+main .img-p4-b {
+  width: 100%;
+}/*# sourceMappingURL=style.css.map */
